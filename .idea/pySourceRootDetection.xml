@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PySourceRootDetectionService">
+    <option name="sourcePathsSet">
+      <set>
+        <option value="$PROJECT_DIR$/10_testing/ex/02_vehicle" />
+        <option value="$PROJECT_DIR$/03_inheritance/ex/04_need_for_speed" />
+        <option value="$PROJECT_DIR$/10_testing/ex/03_hero" />
+        <option value="$PROJECT_DIR$/10_testing/ex/04_student" />
+      </set>
+    </option>
+  </component>
+</project>
