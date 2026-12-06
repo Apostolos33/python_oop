@@ -3,10 +3,16 @@
   <component name="PySourceRootDetectionService">
     <option name="sourcePathsSet">
       <set>
-        <option value="$PROJECT_DIR$/10_testing/ex/02_vehicle" />
-        <option value="$PROJECT_DIR$/03_inheritance/ex/04_need_for_speed" />
         <option value="$PROJECT_DIR$/10_testing/ex/03_hero" />
         <option value="$PROJECT_DIR$/10_testing/ex/04_student" />
+        <option value="$PROJECT_DIR$/03_inheritance/ex/04_need_for_speed" />
+        <option value="$PROJECT_DIR$/10_testing/ex/02_vehicle" />
+        <option value="$PROJECT_DIR$/11_exam_preperation/project" />
+        <option value="$PROJECT_DIR$/11_exam_preperation" />
+        <option value="$PROJECT_DIR$/11_exam_preperation/problem_3" />
+        <option value="$PROJECT_DIR$/12_regural_exam_2024/problems_1_2" />
+        <option value="$PROJECT_DIR$/13_regular_exam_2026/problems_1_2" />
+        <option value="$PROJECT_DIR$/13_regular_exam_2026/problem_3" />
       </set>
     </option>
   </component>
